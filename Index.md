@@ -4,6 +4,6 @@
 **Getting started**
 * [[Installation]]
 * [[Run Project]]
-* [[Overview structure]]
+* [[Project Structured]]
 
 
