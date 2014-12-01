@@ -1,4 +1,3 @@
-File Structure
 ```
 root
 |- bridge             # API between client and browser for Meteor.call()
