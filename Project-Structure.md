@@ -14,13 +14,13 @@ File Structure
 |   |   |   |-- some-other-page.html
 |   |   |   |-- some-other-page.styl
 |   |   |   |-- some-other-page.js
-|-- lib                                # utility code (client+server)
-|   |-- vendor                         # third-party utility code (client+server)
-|-- model                              # contains database schemas and validators for queries
-|-- packages                           # related code can be put into a single package
-|-- private                            # static assets that can be accessed ONLY by the server
-|-- public                             # static assets that are PUBLIC available like images, e.g. /img/favicon.png
-|-- server                             # code which ONLY runs on the server
-|-- settings                           # 'hckrs' executable automatically attach settings file on start up
-|-- tools                              # command line scripts used by the 'hckrs' executable
+|-- lib                # utility code (client+server)
+|   |-- vendor         # third-party utility code (client+server)
+|-- model              # contains database schemas and validators for queries
+|-- packages           # related code can be put into a single package
+|-- private            # static assets that can be accessed ONLY by the server
+|-- public             # static assets that are PUBLIC available like images, e.g. /img/favicon.png
+|-- server             # code which ONLY runs on the server
+|-- settings           # 'hckrs' executable automatically attach settings file on start up
+|-- tools              # command line scripts used by the 'hckrs' executable
 ```
