@@ -1,4 +1,5 @@
 File Structure
+```
 |-- bridge
 |-- client       
 |   |-- admin                           *same structure as 'pages', but these are related to the admin pages*
@@ -20,3 +21,4 @@ File Structure
 |-- server       *code which ONLY runs on the server*
 |-- settings
 |-- tools
+```
