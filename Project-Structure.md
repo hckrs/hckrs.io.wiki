@@ -18,9 +18,9 @@ File Structure
 |   |-- vendor         # third-party utility code (client+server)
 |-- model              # contains database schemas and validators for queries
 |-- packages           # related code can be put into a single package
-|-- private            # static assets that can be accessed ONLY by the server
-|-- public             # static assets that are PUBLIC available like images, e.g. /img/favicon.png
+|-- private            # static assets, accessed ONLY by the server
+|-- public             # static assets, e.g. PUBLIC images like /img/logo.png
 |-- server             # code which ONLY runs on the server
-|-- settings           # 'hckrs' executable automatically attach settings file on start up
+|-- settings           # 'hckrs' executable attaching this files on start up
 |-- tools              # command line scripts used by the 'hckrs' executable
 ```
