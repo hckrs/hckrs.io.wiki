@@ -1,6 +1,6 @@
 File Structure
 ```
-hckrs.io-development
+repo
 |- bridge             # API between client and browser for Meteor.call()
 |- client             # code which ONLY runs on the client
 |  |- admin           # same structure as 'pages', but then for admin
