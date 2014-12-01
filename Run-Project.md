@@ -13,7 +13,8 @@ In order to develop hckrs.io you need to run the whole project locally on your c
 Copy this URL to your browser's address bar.
 
 ####Login at the site
-Now meteor is running and you have opened the local site in your browser you will hopefully see a working copy of hckrs.io. In order to signup/login **YOU HAVE TO USE TWITTER**, because *Facebook* and *Github* don't work locally. In the case you really want to use the Facebok or Github login, you must make sure your local IP address is 10.0.0.2.  
+Now meteor is running and you have opened the local site in your browser you will hopefully see a working copy of hckrs.io.  
+In order to signup/login **YOU HAVE TO USE TWITTER**, because *Facebook* and *Github* don't work locally. In the case you really want to use the Facebok or Github login, you must make sure your local IP address is 10.0.0.2.  
 
 ####Start coding
 Now you are ready to start coding. Developing a [meteor](http://www.meteor.com) application is great, because each time you edit code, the browser will automatically refresh the page. Happy coding :)
