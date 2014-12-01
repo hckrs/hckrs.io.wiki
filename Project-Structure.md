@@ -1,12 +1,12 @@
 File Structure
 ```
-|-- bridge             # API between client and browser for Meteor.call() commands
+|-- bridge             # API between client and browser for Meteor.call()
 |-- client             # code which ONLY runs on the client
-|   |-- admin          # same structure as 'pages', but related to the admin pages
+|   |-- admin          # same structure as 'pages', but then for admin
 |   |-- lib            # utility code (client)
 |   |   |-- vendor     # third-party utility code (client)
-|   |-- pages          # contains pages for every route, e.g. /hackers, /about, /home
-|   |   |-- some-page* # every page can contain HTML, CSS (stylus) and JavaScript. 
+|   |-- pages          # contains pages for every route, e.g. /hackers, /about
+|   |   |-- some-page* # pages contain HTML, CSS (stylus) and JavaScript. 
 |   |   |   |-- some-page.html
 |   |   |   |-- some-page.styl
 |   |   |   |-- some-page.js
