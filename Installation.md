@@ -6,7 +6,7 @@ hckrs.io is build on top of the JavaScript framework [meteor](http://www.meteor.
 
 1. First, download or clone this repository to your computer.
 2. Open a Terminal and navigate to the project folder, e.g.  
-> cd ~/my-projects/hckrs.io-development/
+`cd ~/my-projects/hckrs.io-development/`
 3. Install the required tools (meteor & hckrs.io), by entering the command  
-> source install.sh
+`source install.sh`
 4. If the tools are successfully installed, you can move on to the section [[Run Project]]   
