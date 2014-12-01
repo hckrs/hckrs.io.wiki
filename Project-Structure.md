@@ -6,14 +6,14 @@ root
 |  |- lib             # utility code (client)
 |  |  |- vendor       # third-party utility code (client)
 |  |- pages           # contains pages for every route, e.g. /hackers, /about
-|  |  |- some-page*   # pages contain HTML, CSS (stylus) and JavaScript. 
-|  |  |  |- some-page.html
-|  |  |  |- some-page.styl
-|  |  |  |- some-page.js
-|  |  |- some-other-page
-|  |  |  |- some-other-page.html
-|  |  |  |- some-other-page.styl
-|  |  |  |- some-other-page.js
+|  |  |- *some-page   # pages contain HTML, CSS (stylus) and JavaScript. 
+|  |  |  |- *some-page.html
+|  |  |  |- *some-page.styl
+|  |  |  |- *some-page.js
+|  |  |- *some-other-page
+|  |  |  |- *some-other-page.html
+|  |  |  |- *some-other-page.styl
+|  |  |  |- *some-other-page.js
 |- lib                # utility code (client+server)
 |  |- vendor          # third-party utility code (client+server)
 |- model              # contains database schemas and validators for queries
