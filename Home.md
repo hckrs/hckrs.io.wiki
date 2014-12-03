@@ -5,5 +5,6 @@
 * [[Installation]]
 * [[Run Project]]
 * [[Project Structure]]
+* [[Command Line Tool]]
 
 
