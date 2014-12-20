@@ -5,10 +5,11 @@ In order to develop hckrs.io you need to run the whole project locally on your c
 ####Run local development server
 1. Open a Terminal an navigate to the project folder, e.g.  
 `cd ~/my-projects/hckrs.io-development/`
-2. Start up a local server by entering the command
+2. Go into the *web* folder by entering `cd web`
+3. Start up a local server by entering the command
 `hckrs run`
-3. Wait, meteor will startup a server. 
-4. After a few seconds the Terminal displays the URL from where you can access the site, e.g. 
+4. Wait, meteor will startup a server. 
+5. After a few seconds the Terminal displays the URL from where you can access the site, e.g. 
 `http://10.0.0.2.xip.io:3000`
 Copy this URL to your browser's address bar.
 
