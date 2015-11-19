@@ -12,7 +12,7 @@ In order to develop hckrs.io you need to run the whole project locally on your c
 `http://10.0.0.2.xip.io:3000`
 Copy this URL to your browser's address bar.
 
-####Login at the site
+####Login
 Now meteor is running and you have opened the local site in your browser you will hopefully see a working copy of hckrs.io.  
 In order to signup/login **YOU HAVE TO USE TWITTER**, because *Facebook* and *Github* don't work locally. In the case you really want to use the Facebook or Github login, you must make sure your local IP address is 10.0.0.2.  
 
