@@ -1,12 +1,11 @@
 ```
 root
-|- bridge             # API between client and browser for Meteor.call()
-|- client             # code which ONLY runs on the client
-|  |- admin           # same structure as 'pages', but then for admin
-|  |- lib             # utility code (client)
-|  |  |- vendor       # third-party utility code (client)
-|  |- pages           # contains pages for every route, e.g. /hackers, /about
-|  |  |- page1        # pages contain HTML, CSS (stylus) and JavaScript. 
+|- client             # code that runs on the client.
+|  |- admin           # HTML/JS/CSS for the admin panel.
+|  |- lib             # utilities
+|  |  |- vendor       # third-party utility code
+|  |- pages           # all HTML/JS/CSS templates and functionality for every page.
+|  |  |- page1        # every page gets its own subdirectory.
 |  |  |  |- page1.html
 |  |  |  |- page1.styl
 |  |  |  |- page1.js
@@ -14,13 +13,10 @@ root
 |  |  |  |- page2.html
 |  |  |  |- page2.styl
 |  |  |  |- page2.js
-|- lib                # utility code (client+server)
-|  |- vendor          # third-party utility code (client+server)
-|- model              # contains database schemas and validators for queries
-|- packages           # related code can be put into a single package
-|- private            # static assets, accessed ONLY by the server
-|- public             # static assets, e.g. PUBLIC images like /img/logo.png
-|- server             # code which ONLY runs on the server
-|- settings           # 'hckrs' executable attaching this files on start up
-|- tools              # command line scripts used by the 'hckrs' executable
+|- packages           # isolate website wide code is wrapped in packages.
+|- private            # static assets (PRIVATE), accessible by the server only.
+|- public             # static assets (PUBLIC), e.g. icons, fonts and images.
+|- server             # code that runs on the server.
+|- settings           # settings file containing credentials.
+|- tools              # command line scripts (run 'hckrs' from the command line)
 ```
